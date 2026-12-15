@@ -1,8 +1,6 @@
 # Climate Scheduler for Home Assistant
 
-![Integration Usage](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=integration%20usage&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.climate_scheduler.total)
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/kneave)
-
+Forked from https://github.com/kneave/climate-scheduler to resolve open issues for my own use as well as add features that benefit me, though I do submit pull-requests to the source project for consideration.
 
 A custom Home Assistant integration that provides intelligent 24-hour, weekday/weekend, and 7-day scheduling for climate entities (thermostats, HVAC systems, and heaters) with an intuitive touch-friendly graph interface.
 
